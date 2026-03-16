@@ -1,4 +1,4 @@
-# [Project Name: Celestine Lanterns
+# Project Name: Celestine Lanterns
 ### A Creative Technology Exploration | SMU Master’s Program
 
 ## 💡 The Concept
